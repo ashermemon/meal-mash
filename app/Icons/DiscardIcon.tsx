@@ -10,7 +10,7 @@ const DiscardIcon = (props: Props) => (
   <Svg
     height={props.setheight}
     width={props.setheight}
-    viewBox="0 0 917.57 836.5"
+    viewBox="0 0 592.89 592.89"
     {...props}
   >
     <Path
@@ -19,7 +19,7 @@ const DiscardIcon = (props: Props) => (
       strokeWidth={100}
       strokeMiterlimit={10}
       fill={"none"}
-      d="m212.34 166.54 492.89 492.9M705.23 166.54l-492.89 492.9"
+      d="m50 50 492.89 492.89M542.89 50 50 542.89"
     />
   </Svg>
 );
