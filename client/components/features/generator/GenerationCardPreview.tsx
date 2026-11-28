@@ -56,12 +56,9 @@ export const GenerationCardPreview = (props: Props) => {
   } as const;
 
   const [imageArea, setImageArea] = React.useState({ width: 0, height: 0 });
-  const imageBottomGap = moderateScale(16);
-  const imageSize = Math.min(
-    imageArea.width * 0.65,
-    imageArea.height - imageBottomGap,
-    scale(230),
-  );
+  const imageBottomGap = 0;
+  const imageSize =
+    Math.min(imageArea.width, imageArea.height - imageBottomGap) * 0.93;
   const nutrientBoxHeight =
     Math.min(scale(136), (imageArea.width - moderateScale(16)) * 0.45) +
     moderateScale(20);
@@ -90,7 +87,7 @@ export const GenerationCardPreview = (props: Props) => {
     width: "100%",
     justifyContent: "space-between",
     alignItems: "center",
-    gap: moderateScale(10),
+    gap: 0,
   } as const;
 
   const imageAreaStyle = {
@@ -98,8 +95,7 @@ export const GenerationCardPreview = (props: Props) => {
     minHeight: 0,
     width: "100%",
     alignItems: "center",
-    justifyContent: "flex-end",
-    paddingBottom: imageBottomGap,
+    justifyContent: "center",
   } as const;
 
   // useEffect(() => {
@@ -119,7 +115,7 @@ export const GenerationCardPreview = (props: Props) => {
             style={{
               width: "100%",
               alignItems: "center",
-              marginBottom: moderateScale(6),
+              marginBottom: 0,
             }}
           >
             <View
@@ -162,8 +158,8 @@ export const GenerationCardPreview = (props: Props) => {
             <View style={imageAreaStyle} onLayout={onImageAreaLayout}>
               {imageSize > 0 ? (
                 <Skeleton
-                  width={imageSize}
-                  height={imageSize}
+                  width={imageSize * 0.85}
+                  height={imageSize * 0.85}
                   radius="round"
                   {...SkeletonSettings}
                 />
@@ -304,7 +300,7 @@ export const GenerationCardPreview = (props: Props) => {
       exiting={FadeOut.duration(300)}
       style={cardStyle}
     >
-      <View style={{ width: "100%", alignItems: "center", marginBottom: moderateScale(6) }}>
+      <View style={{ width: "100%", alignItems: "center", marginBottom: 0, flexShrink: 0 }}>
         <Text
           style={[
             styles.textCentered,
@@ -312,9 +308,12 @@ export const GenerationCardPreview = (props: Props) => {
               fontFamily: "Nunito-Bold",
               fontSize: moderateScale(28),
               lineHeight: moderateScale(32),
+              width: "100%",
             },
           ]}
           numberOfLines={2}
+          adjustsFontSizeToFit
+          minimumFontScale={0.7}
         >
           {props.title}
         </Text>

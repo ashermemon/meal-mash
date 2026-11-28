@@ -61,7 +61,6 @@ export default function SavedCard(props: SavedProps) {
   const styles = useStyles();
   const theme = useTheme();
   const cardShadow = useTintedBoxShadow(theme.greyBlock);
-  const imageGlowShadow = useTintedBoxShadow(theme.backgroundColor, "glow");
   const [saved, setSaved] = useState(true);
   const [savesRecipes, setSavesRecipes] = useContext(SavedRecipesContext);
   const [recipeData, setRecipeData] = useContext(RecipeContext);
@@ -302,7 +301,6 @@ export default function SavedCard(props: SavedProps) {
             >
               <View
                 style={[
-                  imageGlowShadow,
                   { width: scale(70), height: scale(70), borderRadius: 110 },
                 ]}
               >
