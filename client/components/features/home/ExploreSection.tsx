@@ -207,8 +207,8 @@ export default function ExploreSection() {
                   <AppImage
                     source={item.icon}
                     style={{
-                      width: scale(64),
-                      height: scale(64),
+                      width: scale(73.6),
+                      height: scale(73.6),
                     }}
                     contentFit="contain"
                   />

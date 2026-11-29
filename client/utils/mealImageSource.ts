@@ -1,6 +1,6 @@
 import type { MealImage } from "@/contexts/MealImageContext";
 
-export const BOWL_IMAGE = require("@/assets/images/meal-images/bowl.webp");
+export const BOWL_IMAGE = require("@/assets/images/meal-images/placeholder.webp");
 
 export function getMealImageSource(
   mealImages: MealImage[],
