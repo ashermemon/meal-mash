@@ -289,7 +289,8 @@ export default function SavedCard(props: SavedProps) {
             style={[
               {
                 flex: 1,
-                padding: moderateScale(10),
+                paddingVertical: moderateScale(10),
+                paddingHorizontal: moderateScale(4),
               },
             ]}
           >
@@ -301,7 +302,7 @@ export default function SavedCard(props: SavedProps) {
             >
               <View
                 style={[
-                  { width: scale(70), height: scale(70), borderRadius: 110 },
+                  { width: scale(80.5), height: scale(80.5), borderRadius: 110 },
                 ]}
               >
                 <AppImage
@@ -314,7 +315,8 @@ export default function SavedCard(props: SavedProps) {
               <View
                 style={{
                   flex: 1,
-                  paddingHorizontal: moderateScale(20),
+                  minWidth: 0,
+                  paddingHorizontal: moderateScale(12),
                   gap: moderateScale(7),
                 }}
               >
@@ -343,7 +345,8 @@ export default function SavedCard(props: SavedProps) {
               </View>
               <View
                 style={{
-                  marginRight: moderateScale(-20),
+                  marginRight: moderateScale(-4),
+                  flexShrink: 0,
                   alignSelf: "flex-start",
                   marginTop: moderateScale(30),
                 }}

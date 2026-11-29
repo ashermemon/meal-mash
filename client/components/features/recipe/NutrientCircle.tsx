@@ -146,9 +146,7 @@ export default function NutrientCircle({ textInBox }: Props) {
         {slices.map((slice) => {
           const isFocused = focusedIndex === slice.index;
 
-          const currentOuterRadius = isFocused
-            ? rOuter + 6 * unit
-            : rOuter;
+          const currentOuterRadius = isFocused ? rOuter + 6 * unit : rOuter;
           const invisOuterRadius = isFocused
             ? rOuterInvis + 6 * unit
             : rOuterInvis;
@@ -198,9 +196,9 @@ export default function NutrientCircle({ textInBox }: Props) {
   return (
     <View
       style={[
-        circleShadow,
         {
-          backgroundColor: theme.secondaryBoxGrey,
+          backgroundColor: theme.backgroundColor,
+          marginVertical: moderateScale(10),
           borderRadius: moderateScale(15),
           alignItems: "center",
         },

@@ -171,7 +171,7 @@ const followRecipe = () => {
             >
               <View
                 style={[
-                  { width: scale(70), height: scale(70), borderRadius: 110 },
+                  { width: scale(80.5), height: scale(80.5), borderRadius: 110 },
                 ]}
               >
                 <AppImage
@@ -180,7 +180,14 @@ const followRecipe = () => {
                   contentFit="cover"
                 />
               </View>
-              <View style={{ flex: 1, paddingHorizontal: moderateScale(18) }}>
+              <View
+                style={{
+                  flex: 1,
+                  minWidth: 0,
+                  paddingLeft: moderateScale(12),
+                  paddingRight: 0,
+                }}
+              >
                 <Text
                   numberOfLines={1}
                   adjustsFontSizeToFit

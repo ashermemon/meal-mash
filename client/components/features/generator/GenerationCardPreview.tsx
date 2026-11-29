@@ -194,7 +194,9 @@ export const GenerationCardPreview = (props: Props) => {
               ))}
             </View>
 
-            <View style={{ width: "100%" }}>
+            <View
+              style={{ width: "100%", marginVertical: moderateScale(10) }}
+            >
               <Skeleton
                 width={"100%"}
                 height={nutrientBoxHeight}
