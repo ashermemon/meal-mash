@@ -73,8 +73,8 @@ npx expo run:android   # or: npx expo run:ios
 ## Attribution
 
 - [MingCute](https://www.mingcute.com/) (App Icons)
-- [3D Food Icons](https://www.figma.com/community/file/1306623419481612643/free-3d-icons?q_id=5284c37d-cb3a-4738-af27-98574c4fe215&fuid=1651048570569828202)
-- [More 3D Icons](https://www.figma.com/community/file/1079333450202927329/3d-food-icons-free?q_id=5284c37d-cb3a-4738-af27-98574c4fe215&fuid=1651048570569828202)
+- [3D Food Icons](https://www.figma.com/community/file/1079333450202927329/3d-food-icons-free?q_id=5284c37d-cb3a-4738-af27-98574c4fe215&fuid=1651048570569828202)
+- [More 3D Icons](https://www.figma.com/community/file/1306623419481612643/free-3d-icons?q_id=5284c37d-cb3a-4738-af27-98574c4fe215&fuid=1651048570569828202)
 - [Even More 3D Icons](https://www.figma.com/community/file/1143371554048553733/icon-3d-set?q_id=01177be5-0d7d-40ea-8865-77a496afe01e)
 - NO IMAGES OR ASSETS WERE AI GENERATED
 
