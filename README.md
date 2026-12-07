@@ -11,7 +11,7 @@ An app that turns whatever is left in your fridge into a tasty meal. Keep track 
 
 ## Try it out! [linktr.ee/mealmash](https://linktr.ee/mealmash)
 
-- **Android:** download MealMash-1.0.1.apk from [github releases](https://github.com/ashermemon/meal-mash/releases/tag/v1.0.1-beta) and open it on your phone (you have to turn on "allow installing from unknown sources")
+- **Android:** download MealMash-1.0.2.apk from [github releases](https://github.com/ashermemon/meal-mash/releases/tag/v1.0.2-beta) and open it on your phone (you have to turn on "allow installing from unknown sources")
 - **iOS:** join the [TestFlight beta](https://testflight.apple.com/join/gyUzY9ur)
 
 Follow the tutorial when you first open the app. After that, set up your pantry (fridge tab) and add a few ingredients that you have at home. Then go to the meal generator (chef hat tab) and start swiping through recipes
