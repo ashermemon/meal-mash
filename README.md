@@ -73,10 +73,9 @@ npx expo run:android   # or: npx expo run:ios
 ## Attribution
 
 - [MingCute](https://www.mingcute.com/) (App Icons)
-- [Gemini](https://ai.google.dev/) and [Supabase](https://supabase.com/)
-- [3D Food Icons](https://www.figma.com/design/Xzve0EQketJjhNqtbVL57I/3D-Food-Icons-Free--Community-?node-id=11-11&t=S25RkqStLkoZOEZa-0)
-- [More 3D Icons](https://www.figma.com/design/9IZB0gn8Uw6POls2JDM4Zv/Free-3D-Icons--Community-?node-id=0-1&t=Ft7C5jIBzgnlIoXk-0)
-- [Even More 3D Icons](https://www.figma.com/design/ZEwJdrT91uyZbhMHq5rdlo/ICON-3D-SET--Community-?node-id=6-4973&t=YcyPjhSK1V4NTb5M-0)
+- [3D Food Icons](https://www.figma.com/community/file/1306623419481612643/free-3d-icons?q_id=5284c37d-cb3a-4738-af27-98574c4fe215&fuid=1651048570569828202)
+- [More 3D Icons](https://www.figma.com/community/file/1079333450202927329/3d-food-icons-free?q_id=5284c37d-cb3a-4738-af27-98574c4fe215&fuid=1651048570569828202)
+- [Even More 3D Icons](https://www.figma.com/community/file/1143371554048553733/icon-3d-set?q_id=01177be5-0d7d-40ea-8865-77a496afe01e)
 - NO IMAGES OR ASSETS WERE AI GENERATED
 
 ## Feedback
