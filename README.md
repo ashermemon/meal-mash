@@ -5,10 +5,10 @@ An app that turns whatever is left in your fridge into a tasty meal. Keep track 
 I started the project with the name "Never Leftover", aiming to address the problem of leftovers getting thrown out. I noticed that searching up recipes online was boring and tedious and weren't custom to the ingredients you have at home. That's why I decided to let the user add any ingredients they have at home and find the best recipes easily, preventing them from having to thrown the food out.
 
 <p align="center">
-  <img src="docs/screenshots/home.jpg" width="200">
-  <img src="docs/screenshots/recipe-card.jpg" width="200">
-  <img src="docs/screenshots/recipe-details.jpg" width="200">
-  <img src="docs/screenshots/timers.jpg" width="200">
+  <img src="readme/screenshots/home.jpg" width="200">
+  <img src="readme/screenshots/recipe.jpg" width="200">
+  <img src="readme/screenshots/recipe1.jpg" width="200">
+  <img src="readme/screenshots/timers.jpg" width="200">
 </p>
 
 ## Try it out: [linktr.ee/mealmash](https://linktr.ee/mealmash)
@@ -21,9 +21,9 @@ I started the project with the name "Never Leftover", aiming to address the prob
 Meal Generator (swiping through recipes), Pantry (add ingredients you have at home), Grocery List, Saved Recipes, Following Recipes (with detailed instructions and timers), and more
 
 <p align="center">
-  <img src="docs/screenshots/home-explore.jpg" width="200">
-  <img src="docs/screenshots/tutorial-swipe.jpg" width="200">
-  <img src="docs/screenshots/tutorial-grocery.jpg" width="200">
+  <img src="readme/screenshots/explore.jpg" width="200">
+  <img src="readme/screenshots/tutorial.jpg" width="200">
+  <img src="readme/screenshots/tutorial1.jpg" width="200">
 </p>
 
 App built in React Native with Expo, database hosted on Supabase, MMKV for local storage, Reanimated for animations
