@@ -2,6 +2,8 @@
 
 An app that turns whatever is left in your fridge into a tasty meal. Keep track of your pantry, make grocery lists, swipe through recipes, save the ones you like, and more. Made for beginners, people who need to know what to make in a hurry, and people trying to figure out what to do with leftovers!
 
+I started the project with the name "Never Leftover", aiming to address the problem of leftovers getting thrown out. I noticed that searching up recipes online was boring and tedious and weren't custom to the ingredients you have at home. That's why I decided to let the user add any ingredients they have at home and find the best recipes easily, preventing them from having to thrown the food out.
+
 <p align="center">
   <img src="docs/screenshots/home.jpg" width="200">
   <img src="docs/screenshots/recipe-card.jpg" width="200">
@@ -13,10 +15,6 @@ An app that turns whatever is left in your fridge into a tasty meal. Keep track 
 
 - **Android Download (APK)** [github release](https://github.com/ashermemon/meal-mash/releases/tag/v1.0.2-beta) (must turn on allow installing from unknown sources)
 - **iOS (TestFlight)** try the beta with [TestFlight](https://testflight.apple.com/join/gyUzY9ur)
-
-## Why I made it
-
-I started the project with the name "Never Leftover", aiming to address the problem of leftovers getting thrown out. I noticed that searching up recipes online was boring and tedious and weren't custom to the ingredients you have at home. That's why I decided to let the user add any ingredients they have at home and find the best recipes easily, preventing them from having to thrown the food out.
 
 ## Features
 
